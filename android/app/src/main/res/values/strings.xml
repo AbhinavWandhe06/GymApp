@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GymAppz</string>
+    <string name="title_activity_main">GymAppz</string>
+    <string name="package_name">com.gymappz.app</string>
+    <string name="custom_url_scheme">com.gymappz.app</string>
+</resources>
